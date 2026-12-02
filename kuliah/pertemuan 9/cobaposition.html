@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coba Position</title>
+    <style>
+        body {
+            height: 2000px;
+        }
+        .pembungkus {
+            width: 300px;
+            height: 500px;
+            border: 10px solid black;
+            margin: 30px auto;
+            
+        }
+        .kotak {
+            width: 150px;
+            height: 150px;
+        }
+
+        .kotak1 {
+            background-color: lightyellow;
+        }
+
+        .kotak2 {
+            background-color: lightcoral;
+            position: sticky;
+            top: 0;
+           
+      }
+
+        .kotak3 {
+            background-color: cadetblue;
+        }
+
+        /* .dark-bg {
+            position: fixed;
+            background-color: rgba(0, 0, 0, 0.7);
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        } */
+
+        /* .white-box {
+            width: 300px;
+            height: 200px;
+            background-color: white;
+            margin: 0 auto; 
+        } */
+
+        /* .tombol-x {
+            width: 20px;
+            height: 20px;
+            background-color: black;
+            border-radius: 50%;
+            border: 3px solid white;
+            color: white;
+            text-align: center;
+
+        } */
+
+    </style>
+</head>
+<body>
+  <div class="pembungkus">
+<div class="kotak kotak1">kotak 1</div>
+  <div class="kotak kotak2">kotak 2</div>
+  <div class="kotak kotak3">kotak 3</div>
+  </div> 
+
+  <div class="dark-bg">
+    <div class="white-box">Iklan
+        <div class="tombol-x">&times;</div>
+    </div>
+  </div>
+
+  <script>
+    let tombolX = document.querySelector('.tombol-x');
+
+    // tombolX.onclick = function() {
+    //     document.querySelector('.dark-bg').classList.toggle('hide');
+    // }
+        
+  </script>
+</body>
+</html>
